@@ -36,6 +36,6 @@ public class StockController {
             results.add(Math.random() * Math.pow(i, 2));
         }
 
-        return results;
+        return results
   }
 }
